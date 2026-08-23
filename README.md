@@ -1,1 +1,1 @@
-# GeekSquad-PC-Protection-paln
+# GeekSquad-PC-Protection-palnn
